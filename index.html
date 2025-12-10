@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animated Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header" id="home">
+    <div class="logo">Portfolio</div>
+    <nav class="nav">
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hero-subtitle">Hello, I'm</p>
+        <h1 class="hero-title">R.Rajkumar</h1>
+        <p class="hero-text">Software Engineer and CSE student focused on building high-level, professional data-driven applications.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-inner">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-text">
+          I am R.Rajkumar, a CSE student and software engineer with a strong interest in high-level, professional data
+          solutions. I enjoy designing and developing clean, modern web experiences while working with data-driven
+          applications and problem solving.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card" data-delay="0">
+            <h3>HTML & CSS</h3>
+            <p>Semantic markup, modern layouts, responsive design, and animations.</p>
+          </div>
+          <div class="skill-card" data-delay="100">
+            <h3>JavaScript</h3>
+            <p>Interactive interfaces, smooth scrolling, and reusable components.</p>
+          </div>
+          <div class="skill-card" data-delay="200">
+            <h3>UI/UX</h3>
+            <p>Clean visual design with focus on readability and usability.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="internships">
+      <div class="section-inner">
+        <h2 class="section-title">Internships</h2>
+        <div class="projects-grid">
+          <article class="project-card" data-delay="0">
+            <h3>Software Engineering Intern</h3>
+            <p>Worked on building and improving web applications, focusing on clean code, performance, and user
+              experience.</p>
+          </article>
+          <article class="project-card" data-delay="150">
+            <h3>Data Intern</h3>
+            <p>Collaborated on data-driven tasks such as cleaning, analyzing, and visualizing data to support
+              decision-making.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card" data-delay="0">
+            <h3>Project One</h3>
+            <p>A modern landing page with smooth scroll animations and responsive layout.</p>
+            <a href="#" class="project-link">View Demo</a>
+          </article>
+          <article class="project-card" data-delay="150">
+            <h3>Project Two</h3>
+            <p>A portfolio gallery built with pure JavaScript and CSS transitions.</p>
+            <a href="#" class="project-link">View Demo</a>
+          </article>
+          <article class="project-card" data-delay="300">
+            <h3>Project Three</h3>
+            <p>A minimal web app prototype showcasing UI components and micro-interactions.</p>
+            <a href="#" class="project-link">View Demo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-text">Have a project in mind or just want to say hi? Reach out using the form below.</p>
+        <form class="contact-form" onsubmit="event.preventDefault();">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn primary">Send Message</button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    03
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
